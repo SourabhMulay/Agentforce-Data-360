@@ -453,3 +453,127 @@ Streaming process kind of like record comes in then we apply transforms and then
 <img width="1196" height="404" alt="image" src="https://github.com/user-attachments/assets/61afe8c3-3af0-41ff-b1e6-49efb9423762" />
 
 <img width="1226" height="523" alt="image" src="https://github.com/user-attachments/assets/359ec41b-a3d0-4d6c-be08-63e3750c210b" />
+
+<hr>
+
+## Apply Transformations
+
+ooking stream in particular contains mixed data. The majority of attributes are
+relevant to the engagement (Booking transaction), such as Booking start date
+date, Booking end date and so forth. But there are a few attributes that are
+relevant for the customer profile, such as details of their driver license and
+various membership program numbers.
+
+Try:
+
+````
+select id,Customer__r.Name,Start_Date_Time__c,End_Date_Time__c,
+Driver_Licence_Number__c,Membership_Number__c from booking__c where
+Driver_Licence_Number__c != null OR Membership_Number__c != null
+````
+
+When the data stream is mapped to the data model it is not possible to map a
+given data stream to the mixed categories data model objects. Therefore we will
+take advantage of Data Transform functionality, extracting various identifiers such
+as membership and driver license numbers and storing them in a separate data
+lake object.Comparing Data Transforms with formula fields you’ll notice that
+formula field operates in the context of a single record / row of data
+however in data transform you can access all records within the data
+stream.
+
+Before configuring the Data Transform it is necessary to create a destination data
+lake object where resulting records will be stored
+
+Create a New Data Lake Object:
+
+<img width="2924" height="1260" alt="image" src="https://github.com/user-attachments/assets/0db026c6-d8f3-48e0-a02a-2eefe46ab998" />
+
+<img width="2844" height="1360" alt="image" src="https://github.com/user-attachments/assets/1722f78f-6d2f-46f6-ae38-06d3232fd235" />
+
+You see by default 4 fields that were created for you. These enable the maintenance of data lineage as well as other system usage.
+
+Field Label Data Type Primary Key
+Party Identification ID Text Yes
+Party Text No
+Party Identification Type Text No
+Identification Name Text No
+Identification Number Text No
+
+
+<img width="2426" height="1260" alt="image" src="https://github.com/user-attachments/assets/7248d4c5-bfc9-4f5d-bef5-3dd13d2b5753" />
+
+add the DLO to the data space! Open Data Space tab and open the data space and you'll see add DLO option:
+
+<img width="2990" height="1366" alt="image" src="https://github.com/user-attachments/assets/ea140b1c-20bf-4318-8743-e6b12a36e4b7" />
+
+
+<img width="2576" height="1460" alt="image" src="https://github.com/user-attachments/assets/69532e25-f5a6-4c7c-a834-9583b208dae7" />
+
+Now we have setup the new DLO to stored batched transformed Data. But why we did this? we have added the additional field in DLO is because we'll goin to map this data with PARTY DMO. 
+
+https://help.salesforce.com/s/articleView?id=data.c360_a_party_data_model.htm&type=5
+
+So we have created similar kind of fields. 
+
+Whenever we create the DLO, It needed to be added in "DataSpace". 
+
+Now lets create Batch Data Transform. 
+
+<img width="2934" height="1400" alt="image" src="https://github.com/user-attachments/assets/dfb3c11d-789c-4741-b250-01b3b6eda53b" />
+
+<img width="2852" height="1396" alt="image" src="https://github.com/user-attachments/assets/ae9ed16d-112f-4017-9151-d428f663d764" />
+
+<img width="2808" height="1374" alt="image" src="https://github.com/user-attachments/assets/225853e3-1b87-4a60-8b6e-dc8dac099418" />
+
+Add Object: (DLO)
+
+<img width="2392" height="1408" alt="image" src="https://github.com/user-attachments/assets/a89bf511-3566-452b-b469-62bb9f109b15" />
+
+<img width="2992" height="1576" alt="image" src="https://github.com/user-attachments/assets/9ea5c047-03bb-458d-87bb-f3f03b0ad496" />
+
+Add the filter: (Driving license Number ! = NULL), Adding a custom expression to filter
+
+<img width="2344" height="1214" alt="image" src="https://github.com/user-attachments/assets/1ca1ae38-b554-49cd-bf6f-8ed89b2f14ba" />
+
+put:
+
+```
+char_length(Driver_Licence_Number_c__c) > 0
+```
+
+Now select the Transform and we don't need Membership column so DROP that column. Select the Column and right side options have drop column option. 
+
+<img width="2990" height="1454" alt="image" src="https://github.com/user-attachments/assets/359dd916-f9e9-4330-b3fe-d18edf1e9580" />
+
+Now select driving License column and beside drop column option we have Edit Attributes column so select that. 
+
+<img width="2964" height="1500" alt="image" src="https://github.com/user-attachments/assets/9181d489-76b5-4528-bdd8-1766d8bfab8c" />
+
+<img width="1888" height="1276" alt="image" src="https://github.com/user-attachments/assets/b4b31ffa-8c00-457f-8237-7daa3c6bec34" />
+
+There are many records with duplicates so use aggregate function.
+
+<img width="2992" height="1620" alt="image" src="https://github.com/user-attachments/assets/d60e38f0-e80c-4e56-b655-b3a1a1dc21ed" />
+
+We need to add some formulas so add one more transform element. 
+
+Add a Transform and use custom formula to add fields, 
+
+1. Party Identification ID (concat(Customer_c__c,'_',Identification_Number__c))
+2. Party Identification Type (TEXT: 'Person Identification')
+3. Identification Name (TEXT: 'Driver License')
+
+<img width="2978" height="1596" alt="image" src="https://github.com/user-attachments/assets/cb0766cd-ea67-4288-931c-1b84145182fb" />
+
+<img width="3002" height="1542" alt="image" src="https://github.com/user-attachments/assets/2b76543e-5810-4a4c-aa82-c2585b6f4e6a" />
+
+
+Add Output:
+
+<img width="2998" height="1618" alt="image" src="https://github.com/user-attachments/assets/01cd4e34-07f3-42f1-8e63-93804eeb67c9" />
+
+the end results will look a like:
+
+<img width="2998" height="1618" alt="image" src="https://github.com/user-attachments/assets/69c37cfe-5f1d-4312-bc12-4a7b2c76edb9" />
+
+
