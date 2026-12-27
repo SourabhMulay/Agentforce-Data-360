@@ -65,3 +65,9 @@ One DLO can be mapped to multiple DMO's! and one source DLO field can be mapped 
 
 <img width="1191" height="609" alt="image" src="https://github.com/user-attachments/assets/74649aae-f4a3-4fea-9770-fabff15eb5de" />
 
+You can create the cardinality in DMO. In relationships of DMO you have Cardinality. 
+
+<img width="1214" height="662" alt="image" src="https://github.com/user-attachments/assets/b8aea3a2-db32-4e73-81d9-b184a9ba52a9" />
+
+<img width="1222" height="596" alt="image" src="https://github.com/user-attachments/assets/d1fa095f-1bcb-488e-8c5a-ffb1203aaec5" />
+
