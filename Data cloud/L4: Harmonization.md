@@ -98,3 +98,29 @@ Think of Party as the common relationship reference used by Data Cloud to associ
 
 Once you create the new DMO out of DLO, System will handle the mapping by its own.
 
+
+#### Mapping for S3 Data streams
+
+here for s3 data that we have injected we need to map it by our own. for eComm Customer Profile, Click Select Objects and add Contact Point Email , Individual and Party Identification.
+
+It will map some of fields by default but in order to unify map the below fields.
+
+<img width="693" height="371" alt="image" src="https://github.com/user-attachments/assets/a7bc7168-30e0-42ac-bb45-d6b8c6a2356e" />
+
+**OBJECT: eComm Order**
+
+The eComm Order data stream will need a few custom fields added to the target
+DMO - Sales Order. We’ve already added custom fields to the object from the
+mapping screen.
+
+<img width="2984" height="1358" alt="image" src="https://github.com/user-attachments/assets/babfcd7e-ce63-4df1-b5fd-624c723b41ce" />
+
+Now we need to setup the relationship, One Individual can have multiple orders So, In mapping section you'll have view relations button:
+
+<img width="651" height="223" alt="image" src="https://github.com/user-attachments/assets/77814620-9193-4fdc-9d18-714149632cea" />
+
+
+<img width="2840" height="1443" alt="image" src="https://github.com/user-attachments/assets/dcb84355-61d2-4de6-aa71-bb9e3cd4895e" />
+
+<img width="2568" height="979" alt="image" src="https://github.com/user-attachments/assets/2dd61ced-4758-48b5-9a1f-84aa36f750f4" />
+
