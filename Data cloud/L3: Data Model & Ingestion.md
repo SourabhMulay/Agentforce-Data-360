@@ -603,7 +603,7 @@ Now after, attach to output as append. Like this,
 
 ### Data Transformation - Store Lookup Data.
 
-Salesforce only allow single data source for a stream. But w.r.t to other data source it allows to ingest. 
+Salesforce only allow single data source for a stream. But w.r.t to other data source it allows to ingest. So ingesting same data source with diff setting multiple time!
 
 <hr>
 
