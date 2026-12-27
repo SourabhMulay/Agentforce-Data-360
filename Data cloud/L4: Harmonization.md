@@ -88,3 +88,13 @@ So, don't interpret Party as a separate parent object just because it appears on
 Think of Party as the common relationship reference used by Data Cloud to associate identity-related records with an Individual.
 
 <img width="3024" height="7606" alt="image" src="https://github.com/user-attachments/assets/51bfb883-c69f-434f-98e8-7274368ba473" />
+
+
+<hr>
+
+#### Map Booking Object
+
+<img width="2964" height="1544" alt="image" src="https://github.com/user-attachments/assets/4d8e0706-aa3d-44c3-b28e-689e534d5624" />
+
+Once you create the new DMO out of DLO, System will handle the mapping by its own.
+
