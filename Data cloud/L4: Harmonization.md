@@ -79,4 +79,12 @@ You can create the cardinality in DMO. In relationships of DMO you have Cardinal
 
 You can start from scratch but these are the one mapped by system!!
 
+The important distinction is:
+- Individual ID (PK): The primary key of the Individual record.
+- Party on Individual: Represents the Individual's identity in the broader Party relationship model.
+- Party on Contact Point objects: References the corresponding Individual/Party.
+So, don't interpret Party as a separate parent object just because it appears on multiple objects.
+
+Think of Party as the common relationship reference used by Data Cloud to associate identity-related records with an Individual.
+
 <img width="3024" height="7606" alt="image" src="https://github.com/user-attachments/assets/51bfb883-c69f-434f-98e8-7274368ba473" />
