@@ -599,6 +599,15 @@ Now after, attach to output as append. Like this,
 
 <img width="2980" height="1624" alt="image" src="https://github.com/user-attachments/assets/c459ea75-f21f-413b-8e6f-6dd2bb0cdfc5" />
 
+<hr>
+
+### Data Transformation - Store Lookup Data.
+
+Salesforce only allow single data source for a stream. But w.r.t to other data source it allows to ingest. 
+
+<hr>
+
+
 
 
 
