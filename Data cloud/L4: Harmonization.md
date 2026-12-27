@@ -71,3 +71,12 @@ You can create the cardinality in DMO. In relationships of DMO you have Cardinal
 
 <img width="1222" height="596" alt="image" src="https://github.com/user-attachments/assets/d1fa095f-1bcb-488e-8c5a-ffb1203aaec5" />
 
+
+##### Lets map the DLO of contact to Few of DMOs
+
+<img width="2452" height="1272" alt="image" src="https://github.com/user-attachments/assets/174e38d9-f52a-4315-b0a8-122c8c628e57" />
+
+
+You can start from scratch but these are the one mapped by system!!
+
+<img width="3024" height="7606" alt="image" src="https://github.com/user-attachments/assets/51bfb883-c69f-434f-98e8-7274368ba473" />
