@@ -57,3 +57,11 @@ For example, one customer can have:
 
 <img width="1142" height="496" alt="image" src="https://github.com/user-attachments/assets/8e59efb9-db12-42a9-b42e-70c39a7ec0c3" />
 
+<hr>
+
+### Data Mapping:
+
+One DLO can be mapped to multiple DMO's! and one source DLO field can be mapped to the multiple DMO's field. But one DMO field can be mapped to one DLO field. 
+
+<img width="1191" height="609" alt="image" src="https://github.com/user-attachments/assets/74649aae-f4a3-4fea-9770-fabff15eb5de" />
+
