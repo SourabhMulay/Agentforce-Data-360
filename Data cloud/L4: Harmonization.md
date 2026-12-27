@@ -2,3 +2,58 @@
 
 ### Overview of Data Mapping
 
+Data 360 Harmonization,
+
+Translate Your system of record objects and fields into a common data model. In our scenario we ingested data from CRM and S3 but there can be many sources from where we can ingest the data, but whatsoever data we ingest we need to map that data in canonical data model of 360. Lets take example:
+
+If you are ingesting Contact, Account from service cloud, Profiles, order from Ecom cloud or etc. And information can be same or diff in term of diff source. If we need to do unification then harmonization process is important at front. Under harmonization we map the data to data 360 model. 
+
+<img width="1192" height="599" alt="image" src="https://github.com/user-attachments/assets/5963f472-7770-4e39-8696-f7b84b919582" />
+
+Take an example:
+
+From Ecomm you are getting profile data (FullName, DOB, Email) and Harmonized data Model has two objects given, Individual & CP Email (Contact Point Email) these are two entities available. Now we'll go map this input data from ECOMM to harmonized model.
+Email gets mapped to CP Email field and other fields to Individual. (ref below diagram)
+
+Harmonized model supports a lot more things. It Enable identity resolution and creation of Unified Profiles and many more as listed below.
+
+<img width="1229" height="647" alt="image" src="https://github.com/user-attachments/assets/9f040959-bb8b-44d5-91b3-b9087220d8f4" />
+
+We always perform mapping from DLO's to DMO's. 
+
+<img width="1218" height="647" alt="image" src="https://github.com/user-attachments/assets/5d5ee672-2089-4a7c-a9d5-c60dd2ea3185" />
+
+#### Relationships
+
+Relations are configured to ensure all objects are tied back directly or indirectly to an entity that will be used in segmentation.
+**Relationships are only aligned to DMO's. Nothing else!!** 
+
+<img width="1207" height="542" alt="image" src="https://github.com/user-attachments/assets/cf15ccf8-295b-44c2-91b2-982138e75b15" />
+
+
+#### Perquisite to be checked before data mapping. 
+
+<img width="1182" height="604" alt="image" src="https://github.com/user-attachments/assets/8b90933d-2f5d-4a85-ab76-c759bf6a4633" />
+<img width="1093" height="566" alt="image" src="https://github.com/user-attachments/assets/2d08657d-fc7e-438f-97f4-34bd32d0a0bb" />
+<img width="1097" height="530" alt="image" src="https://github.com/user-attachments/assets/5b583c3f-f1c5-403d-a513-d1dd79abe93b" />
+
+All these are connected to individual. Everything connected to Individual with the help of party!! In Salesforce Data Cloud, everything is connected through Party because Party acts as the common identity reference (relationship key) for a person or entity.
+
+Think of Party as the central connection point that tells Data Cloud:
+
+"All these records belong to the same person."
+
+For example, one customer can have:
+- Multiple email addresses.
+- Multiple phone numbers.
+- Multiple physical addresses.
+- Social media identities.
+- App identities.
+- Government or other identification numbers.
+
+<img width="1227" height="635" alt="image" src="https://github.com/user-attachments/assets/c2bdf3be-50d2-4be2-abab-0ebb49d592c3" />
+
+<img width="1174" height="569" alt="image" src="https://github.com/user-attachments/assets/e03b1f8f-2618-46aa-8496-142066dda3ba" />
+
+<img width="1142" height="496" alt="image" src="https://github.com/user-attachments/assets/8e59efb9-db12-42a9-b42e-70c39a7ec0c3" />
+
