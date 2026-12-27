@@ -574,6 +574,27 @@ Add Output:
 
 the end results will look a like:
 
-<img width="2998" height="1618" alt="image" src="https://github.com/user-attachments/assets/69c37cfe-5f1d-4312-bc12-4a7b2c76edb9" />
+<img width="2122" height="764" alt="image" src="https://github.com/user-attachments/assets/34022553-6e7d-4e4d-961b-de1152cdec19" />
+
+
+Now Copy paste the items till transforms and split the input there: Just select connect nodes option! no JOINS.
+
+<img width="2924" height="1556" alt="image" src="https://github.com/user-attachments/assets/937c050e-ba23-427c-82b8-9d51bda71f56" />
+
+Remove that Drop column from 1st copied Trasform.
+
+<img width="2812" height="1524" alt="image" src="https://github.com/user-attachments/assets/facb9d2b-6a86-4e48-8039-a8c195abf1a3" />
+
+Here drop the driving License Number:
+
+<img width="2680" height="1552" alt="image" src="https://github.com/user-attachments/assets/41a531f3-624a-4bc9-9cae-5c76aabf5fbb" />
+
+Bit changes in formulae are required in context of membership number:
+
+<img width="2920" height="1616" alt="image" src="https://github.com/user-attachments/assets/691355d1-afd5-4507-b64e-dfa2b6e1d2aa" />
+
+Now after, attach to output as append. Like this,
+
+<img width="2882" height="1166" alt="image" src="https://github.com/user-attachments/assets/91307da6-a8ce-4465-bfe1-4ac03d77713d" />
 
 
