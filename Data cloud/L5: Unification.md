@@ -148,3 +148,28 @@ Click New and create a ruleset!
 <img width="2395" height="1220" alt="image" src="https://github.com/user-attachments/assets/c75ee7d9-a9d6-4bb4-8f33-a7e5ca2ea823" />
 
 <img width="2393" height="1207" alt="image" src="https://github.com/user-attachments/assets/e5d786bd-850d-4af2-9485-edbb703dd220" />
+
+
+Click on configure to configure the matching rule.
+
+<img width="2498" height="1355" alt="image" src="https://github.com/user-attachments/assets/657f28a2-cb13-48a4-88aa-351a0284fc50" />
+
+<img width="2323" height="1412" alt="image" src="https://github.com/user-attachments/assets/c25aec83-c64b-4ce8-b543-8c159dde25fb" />
+
+<img width="2273" height="1393" alt="image" src="https://github.com/user-attachments/assets/5fee98de-3709-46c6-bed2-2e947af3b329" />
+
+<img width="2267" height="1400" alt="image" src="https://github.com/user-attachments/assets/9d798f7c-12c3-43fb-bc63-31fedc2aaab3" />
+
+Custom Match Rule:
+
+<img width="2285" height="1481" alt="image" src="https://github.com/user-attachments/assets/29f0f4e7-46bf-4ca6-8ccf-38b09b6ec2b2" />
+<img width="1700" height="1382" alt="image" src="https://github.com/user-attachments/assets/949a723a-fd95-4e13-acf7-c111b0427ece" />
+
+Edit the Reconciliation rule default and you can set it priority wise.
+
+<img width="2429" height="1011" alt="image" src="https://github.com/user-attachments/assets/73eaeb3a-3025-49c5-82dd-aa3e8b21014a" />
+
+<img width="2739" height="1186" alt="image" src="https://github.com/user-attachments/assets/e430d1ba-dcba-423b-a211-053a7b225b7a" />
+
+
+Click on Run Ruleset button to execute or schedule the run. It might take 30 mins.
