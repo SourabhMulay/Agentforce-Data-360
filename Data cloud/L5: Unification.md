@@ -59,3 +59,21 @@ You can also create own custom rules! (Exact and fuzzy matches)
 
 <img width="1177" height="611" alt="image" src="https://github.com/user-attachments/assets/83788c36-a698-49b0-9f8e-606109789c26" />
 
+#### Exact Match Method: (Two values exactly same)
+
+exact match is case insensitive.
+
+<img width="1084" height="567" alt="image" src="https://github.com/user-attachments/assets/c29b2bd6-5fc8-4c06-ac87-06ac4e3976ae" />
+
+#### Exact Normalised Match
+
+It just normalized the data first before matching. (Not available for all the fields or objects)
+
+<img width="1192" height="584" alt="image" src="https://github.com/user-attachments/assets/53586cdb-533f-44f7-9e3f-57abb7a251ed" />
+
+#### Fuzzy match with precisions 
+
+When values are not exactly same but can be same in term of pronunciation, spelling or meaning. It's available for first name field of individual Object. 
+
+<img width="1202" height="622" alt="image" src="https://github.com/user-attachments/assets/ce6b8220-f2d8-491d-b563-e34ff954db8e" />
+
