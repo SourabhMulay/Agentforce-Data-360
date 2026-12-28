@@ -173,3 +173,24 @@ Edit the Reconciliation rule default and you can set it priority wise.
 
 
 Click on Run Ruleset button to execute or schedule the run. It might take 30 mins.
+
+
+<hr>
+
+## Result of Identity Resolution
+
+There is no % of figure to define the % of unification good or bad. Too higher matching rate or too low matching rate is not good because either you had matched nothing or you may have matched anything. 
+
+**Overview of Consolidation Rate**
+
+CR is amount by which source profiles combined to produce Unified profiles.
+
+CR calculated as :
+
+## > 1 - (Number of Unified Individuals / Number of Source Individuals)
+
+Imagine you have 10 source records, after consolidation (based on fuzzy name and email). you get 7 unified profiles. Resulting in CR of 30%, meaning 3 individual profiles were combined. 
+
+So it nothing but how many records got diluted. like out of 10 if we get 2 records then can we say that 8 records got diluted to make 2. so total success rate or dilution rate is 80%.
+
+
