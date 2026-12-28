@@ -25,3 +25,34 @@ Once identity resolution has been done then reconciliation process defined what 
 Validate the results after reconciliation because there can be mal matches. You can run identity resolution at any time if needs changes in matching process or reconciliation process. 
 
 
+<hr>
+
+## Terminologies we use in Identity Resolution
+
+<img width="1103" height="527" alt="image" src="https://github.com/user-attachments/assets/10df6077-0ad8-42c7-9c3a-8abdc2490ab5" />
+
+What Unified profile really mean?? (Single Customer Consolidated Record)
+
+<img width="1129" height="630" alt="image" src="https://github.com/user-attachments/assets/75e41bda-d522-4811-8a8d-3120c403bf2a" />
+
+You'll be using this for task like segmentation and activation where you'll be sending data to external systems.
+
+#### Resolution Ruleset
+
+Resolution contains matching and reconciliation rules. and both are in that ruleset. Important things to remember is that you must have a matching rule. matching rule and reconciliation rule must be the part of ruleset and scheduling it is mandatory. 
+
+Suppose you are deleting the ruleset? All the dependancies and unified profiles will get erased. Once you delete resolution rule set it will erase all the operations along.
+
+<img width="1117" height="587" alt="image" src="https://github.com/user-attachments/assets/9f6de05c-f6c0-4c02-9c07-bb6354afdd54" />
+
+
+#### Match rules
+
+<img width="1174" height="557" alt="image" src="https://github.com/user-attachments/assets/18371ff8-fdfb-4b7a-a115-4d4bdb44f9e7" />
+
+
+**Default Match Rules:**
+
+<img width="1070" height="553" alt="image" src="https://github.com/user-attachments/assets/48f94f48-cf91-453e-bf00-05f407bd5cb5" />
+
+You can also create own custom rules! 
