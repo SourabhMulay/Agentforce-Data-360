@@ -55,4 +55,7 @@ Suppose you are deleting the ruleset? All the dependancies and unified profiles 
 
 <img width="1070" height="553" alt="image" src="https://github.com/user-attachments/assets/48f94f48-cf91-453e-bf00-05f407bd5cb5" />
 
-You can also create own custom rules! 
+You can also create own custom rules! (Exact and fuzzy matches)
+
+<img width="1177" height="611" alt="image" src="https://github.com/user-attachments/assets/83788c36-a698-49b0-9f8e-606109789c26" />
+
