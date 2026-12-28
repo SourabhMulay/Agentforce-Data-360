@@ -109,18 +109,19 @@ Identity Resolution identifies that all three records belong to the same person.
 
 Salesforce provides fields such as:
 
-  Field                           Meaning
-SourceRecordId__c             Original source record ID
-UnifiedRecordId__c            ID of the unified record
-ssot__DataSourceId__c         Identifies the data source
-ssot__DataSourceObjectId__c   Identifies the source object
-CreatedDate__c                When the link record was created
+| Field | Meaning |
+|---|---|
+| `SourceRecordId__c` | Original source record ID |
+| `UnifiedRecordId__c` | ID of the unified record |
+| `ssot__DataSourceId__c` | Identifies the data source |
+| `ssot__DataSourceObjectId__c` | Identifies the source object |
+| `CreatedDate__c` | When the link record was created |
 
-Example: Unified Link Individual
+## Example: Unified Link Individual
 
-SourceRecordId   UnifiedRecordId
-IND-101          UID-9001
-IND-202          UID-9001
-IND-303          UID-9001
-
+| SourceRecordId | UnifiedRecordId |
+|---|---|
+| IND-101 | UID-9001 |
+| IND-202 | UID-9001 |
+| IND-303 | UID-9001 |
 
