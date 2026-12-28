@@ -124,3 +124,10 @@ Now we need to setup the relationship, One Individual can have multiple orders S
 
 <img width="2568" height="979" alt="image" src="https://github.com/user-attachments/assets/2dd61ced-4758-48b5-9a1f-84aa36f750f4" />
 
+For eComm Line item:
+
+<img width="2962" height="1254" alt="image" src="https://github.com/user-attachments/assets/3a6db6f2-faa1-4022-acab-d8e21fcaec9e" />
+
+also add a new field named as "Loyalty Points" with type Number and map it with Ecom loyalty point field.
+
+
