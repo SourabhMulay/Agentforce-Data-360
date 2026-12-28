@@ -187,7 +187,7 @@ CR is amount by which source profiles combined to produce Unified profiles.
 
 CR calculated as :
 
-## > 1 - (Number of Unified Individuals / Number of Source Individuals)
+> ## 1 - (Number of Unified Individuals / Number of Source Individuals)
 
 Imagine you have 10 source records, after consolidation (based on fuzzy name and email). you get 7 unified profiles. Resulting in CR of 30%, meaning 3 individual profiles were combined. 
 
