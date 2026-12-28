@@ -194,3 +194,4 @@ Imagine you have 10 source records, after consolidation (based on fuzzy name and
 So it nothing but how many records got diluted. like out of 10 if we get 2 records then can we say that 8 records got diluted to make 2. so total success rate or dilution rate is 80%.
 
 
+<img width="1158" height="578" alt="image" src="https://github.com/user-attachments/assets/1aaa0fa4-b10b-4734-821c-014a5ab6828e" />
