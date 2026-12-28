@@ -128,3 +128,11 @@ Salesforce provides fields such as:
 <img width="1095" height="226" alt="image" src="https://github.com/user-attachments/assets/848ec88f-8e4b-4c43-b8bd-78065dce774f" />
 
 
+Example:
+
+<img width="1206" height="628" alt="image" src="https://github.com/user-attachments/assets/553ce196-1649-4106-a193-7260148755b4" />
+
+
+Question: Why does Salesforce keep the original source record reference even after creating a Unified Individual?
+
+Because Data 360 should consolidate customer identity without losing the relationship with the original systems.The Unified Link preserves the association between the unified customer and the original source records.
