@@ -77,3 +77,50 @@ When values are not exactly same but can be same in term of pronunciation, spell
 
 <img width="1202" height="622" alt="image" src="https://github.com/user-attachments/assets/ce6b8220-f2d8-491d-b563-e34ff954db8e" />
 
+<hr>
+
+### Identity Resolution Object Model
+
+What will happen after identity resolution is completed? System does create additional DMO's after the identity resolution. It creates Unified Individual DMO & Unified Link DMO (Link objects). Like Multiple Link Object are created under Identity resolution process. Unified Individual represent unique customer with UUID. 
+
+Unified Link: It's something using which you bridge the gap between unified data. So we did took the analogy of Key Ring. So how the key ring will always be linked to your keys? for that you have to leverage the unified link object. 
+
+The easiest way to understand it is:
+- Individual: Represents a person from a particular data source.
+- Unified Individual: Represents the consolidated person after Identity Resolution.
+- Unified Link: Maintains the connection between the original Individual records and the Unified Individual.
+
+Think of Unified Link as a mapping or bridge between source records and the unified customer profile.
+
+Suppose the same customer exists in three different systems.
+
+| Source         | Individual ID | Name  | Email            |
+| -------------- | ------------- | ----- | ---------------- |
+| Salesforce CRM | IND-101       | Rahul | rahul\@gmail.com |
+| Commerce       | IND-202       | Rahul | rahul\@gmail.com |
+| Marketing      | IND-303       | Rahul | rahul\@gmail.com |
+
+Identity Resolution identifies that all three records belong to the same person.
+
+<img width="1714" height="1222" alt="image" src="https://github.com/user-attachments/assets/0415812c-c7fa-45ba-80c7-34a2368cd26c" />
+
+
+**What fields does Unified Link contain?**
+
+Salesforce provides fields such as:
+
+  Field                           Meaning
+SourceRecordId__c             Original source record ID
+UnifiedRecordId__c            ID of the unified record
+ssot__DataSourceId__c         Identifies the data source
+ssot__DataSourceObjectId__c   Identifies the source object
+CreatedDate__c                When the link record was created
+
+Example: Unified Link Individual
+
+SourceRecordId   UnifiedRecordId
+IND-101          UID-9001
+IND-202          UID-9001
+IND-303          UID-9001
+
+
