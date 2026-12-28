@@ -136,3 +136,15 @@ Example:
 Question: Why does Salesforce keep the original source record reference even after creating a Unified Individual?
 
 Because Data 360 should consolidate customer identity without losing the relationship with the original systems.The Unified Link preserves the association between the unified customer and the original source records.
+
+<hr>
+
+## Configure Identity Resolution
+
+<img width="2991" height="1519" alt="image" src="https://github.com/user-attachments/assets/eb940d52-7634-459b-87e8-d102c2fd1de4" />
+
+Click New and create a ruleset!
+
+<img width="2395" height="1220" alt="image" src="https://github.com/user-attachments/assets/c75ee7d9-a9d6-4bb4-8f33-a7e5ca2ea823" />
+
+<img width="2393" height="1207" alt="image" src="https://github.com/user-attachments/assets/e5d786bd-850d-4af2-9485-edbb703dd220" />
