@@ -175,3 +175,8 @@ For the set of time like the window can be (1 hour to 24 hours) in that window y
 
 <img width="1196" height="625" alt="image" src="https://github.com/user-attachments/assets/fc7114e9-7b2e-4b71-a4fa-5b9f2ed9150d" />
 
+
+<img width="1188" height="543" alt="image" src="https://github.com/user-attachments/assets/046758a9-3c92-4aab-82fd-26d8d6f7d191" />
+
+<hr>
+
