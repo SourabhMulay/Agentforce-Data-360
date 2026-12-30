@@ -32,7 +32,7 @@ There are two types of insight we can generate!
 
 Calculated Insight's output is a data object! you can reuse that output to be used in other insights. So it creates a Object out of it. and In case if you want to use output in segmentation or segments then it should Join back to the unified individual in its query.
 
-## 1. Why do we join Calculated Insight output back to Unified Individual?
+#### 1. Why do we join Calculated Insight output back to Unified Individual?
 
 Calculated Insights and Segmentation operate at different levels.
 
@@ -40,9 +40,9 @@ A Calculated Insight creates an aggregated data object containing calculated met
 
 Therefore, we join the Calculated Insight output back to Unified Individual.
 
-## 2. Example: Customer Lifetime Value
+#### 2. Example: Customer Lifetime Value
 
-### Unified Individual
+##### Unified Individual
 
 | Unified Individual ID | Name |
 |---|---|
@@ -50,7 +50,7 @@ Therefore, we join the Calculated Insight output back to Unified Individual.
 | UID-102 | Amit |
 | UID-103 | Priya |
 
-### Sales / Orders
+##### Sales / Orders
 
 | Customer ID | Order Amount |
 |---|---:|
@@ -60,7 +60,7 @@ Therefore, we join the Calculated Insight output back to Unified Individual.
 | UID-103 | 10,000 |
 | UID-103 | 5,000 |
 
-## 3. Calculated Insight Output
+#### 3. Calculated Insight Output
 
 Suppose we create a Calculated Insight to calculate total spending per customer.
 
@@ -77,7 +77,7 @@ Important points:
 - It can be reused by other Calculated Insights.
 - It is not itself the Unified Individual profile object.
 
-## 4. Why Join Back to Unified Individual?
+#### 4. Why Join Back to Unified Individual?
 
 Suppose the marketing team wants to create a segment:
 
@@ -85,7 +85,7 @@ Suppose the marketing team wants to create a segment:
 
 The Calculated Insight knows the spending amount, but segmentation needs to identify the customer profiles that qualify.
 
-### Relationship
+##### Relationship
 
 | Unified Individual ID | Name | Total Spending | Segment |
 |---|---|---:|---|
@@ -95,7 +95,7 @@ The Calculated Insight knows the spending amount, but segmentation needs to iden
 
 The join establishes the relationship between the calculated metric and the customer profile.
 
-## 5. What Happens If You Don't Join?
+#### 5. What Happens If You Don't Join?
 
 Suppose your Calculated Insight only contains:
 
@@ -111,7 +111,7 @@ However, to use the metric as a customer-level segmentation attribute, you need 
 
 Without the required profile relationship, the segmentation engine cannot use the metric as a related profile attribute in the intended way.
 
-## 6. Conceptual SQL Example
+#### 6. Conceptual SQL Example
 
 ```sql
 SELECT
@@ -130,7 +130,7 @@ This identifies customer profiles whose calculated spending exceeds ₹10,000.
 
 Note: This is illustrative SQL. Actual Data 360 object and field names depend on your configuration.
 
-## 7. Calculated Insight vs Segmentation
+#### 7. Calculated Insight vs Segmentation
 
 | Calculated Insight | Segmentation |
 |---|---|
@@ -139,7 +139,7 @@ Note: This is illustrative SQL. Actual Data 360 object and field names depend on
 | Can be reused in other insights | Uses metrics to filter profiles |
 | Does not automatically become a profile | Needs a relationship to the target profile |
 
-## 8. Key Takeaway
+#### 8. Key Takeaway
 
 Calculated Insight produces the **WHAT**:
 
