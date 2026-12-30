@@ -32,9 +32,6 @@ There are two types of insight we can generate!
 
 Calculated Insight's output is a data object! you can reuse that output to be used in other insights. So it creates a Object out of it. and In case if you want to use output in segmentation or segments then it should Join back to the unified individual in its query.
 
-
-# Calculated Insights and Segmentation
-
 ## 1. Why do we join Calculated Insight output back to Unified Individual?
 
 Calculated Insights and Segmentation operate at different levels.
