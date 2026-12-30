@@ -26,7 +26,7 @@ There are two types of insight we can generate!
 <img width="1129" height="518" alt="image" src="https://github.com/user-attachments/assets/9ab926b9-0a98-4500-a697-d14dd8e9a99a" />
 
 
-#### Calculated Insights
+### Calculated Insights
 
 <img width="1210" height="597" alt="image" src="https://github.com/user-attachments/assets/b5485b31-c643-4888-9776-751ab8daa064" />
 
@@ -159,3 +159,19 @@ Joining them allows Data 360 to answer:
 **Which customers have these calculated characteristics?**
 
 That is why joining the Calculated Insight output back to Unified Individual is important for customer-level segmentation.
+
+<hr>
+
+### Streaming Insights
+
+<img width="1187" height="560" alt="image" src="https://github.com/user-attachments/assets/5b8887df-3a96-47b3-94fa-6ae80e0741cb" />
+
+For the set of time like the window can be (1 hour to 24 hours) in that window you'll be analyzing the streaming data for the Insights. 
+
+<img width="1135" height="525" alt="image" src="https://github.com/user-attachments/assets/7e324a59-d006-4c0b-b989-6468d5308d86" />
+
+
+**Difference:**
+
+<img width="1196" height="625" alt="image" src="https://github.com/user-attachments/assets/fc7114e9-7b2e-4b71-a4fa-5b9f2ed9150d" />
+
