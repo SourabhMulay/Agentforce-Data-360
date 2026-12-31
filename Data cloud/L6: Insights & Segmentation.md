@@ -179,3 +179,12 @@ For the set of time like the window can be (1 hour to 24 hours) in that window y
 <img width="1188" height="543" alt="image" src="https://github.com/user-attachments/assets/046758a9-3c92-4aab-82fd-26d8d6f7d191" />
 
 <hr>
+
+## SQL
+
+I am covering this in detailed in section: <a href="https://github.com/SourabhMulay/Agentforce-Data-360/tree/main/Complete%20SQL"> SQL </a>
+
+
+JOINS:
+
+<img width="1216" height="638" alt="image" src="https://github.com/user-attachments/assets/67dc13f6-d85f-43c5-81ad-bda5663654c0" />
