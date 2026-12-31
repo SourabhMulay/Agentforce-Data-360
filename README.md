@@ -14,3 +14,7 @@ Must Understand the concepts and design of Database.
 - [Harmonization](./Data%20cloud/L4%3A%20Harmonization.md)
 - [Unification](./Data%20cloud/L5%3A%20Unification.md)
 - [Insights & Segmentation](./Data%20cloud/L6%3A%20Insights%20%26%20Segmentation.md)
+
+## Complete SQL
+
+- [Introduction to Databases](Complete%20SQL/Introduction%20to%20Databases.md/)
