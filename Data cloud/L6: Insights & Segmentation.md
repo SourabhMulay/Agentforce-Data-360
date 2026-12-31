@@ -180,3 +180,5 @@ For the set of time like the window can be (1 hour to 24 hours) in that window y
 
 <hr>
 
+## SQL
+
